@@ -1,3 +1,4 @@
+require("dotenv").config();
 const express = require('express');//it ia a framework for building web applications in Node.js
 const path = require('path');//
 const mongoose = require("mongoose");//Imports Mongoose, a library that provides a schema-based solution to model and interact with MongoDB databases.
@@ -8,13 +9,15 @@ const session = require('express-session');//allows u to create and manage sessi
 const app = express();
 
   
-  mongoose.connect('mongodb://127.0.0.1:27017/cervello')
-    .then(() => {
-      console.log("Connected to MongoDB");
-    })
-    .catch(err => {
-      console.log("Error connecting to MongoDB: ", err);
-    });
+mongoose.set("bufferCommands", false);
+
+mongoose.connect(process.env.MONGO_URI)
+  .then(() => {
+    console.log("Connected to MongoDB");
+  })
+  .catch(err => {
+    console.error("MongoDB connection error:", err);
+  });
   
 app.use(session({
     secret: 'your_secret_key', // use a strong secret in production

@@ -360,7 +360,7 @@ Run the appropriate seed script after configuring your MongoDB connection.
 <img width="1920" height="4811" alt="image" src="https://github.com/user-attachments/assets/205c1933-aed4-46d7-a92d-d9a332a31f24" />
 <img width="1920" height="4259" alt="image" src="https://github.com/user-attachments/assets/b7e87511-1af2-432e-b21b-36dd3f2667c4" />
 <img width="1920" height="4656" alt="image" src="https://github.com/user-attachments/assets/5ef3072b-5b3f-4e55-bf56-35ebcd5a9a75" />
-<img width="1920" height="4656" alt="image" src="https://github.com/user-attachments/assets/ee0d3597-44a9-4f34-b417-321957b1ad91" />
+<img width="1920" height="3965" alt="image" src="https://github.com/user-attachments/assets/01b3a21c-f68d-4516-aaee-eeb53a8fd1ce" />
 <img width="1914" height="946" alt="image" src="https://github.com/user-attachments/assets/26b7dcea-d8f5-4d5c-8070-83c3cb2395f1" />
 <img width="1920" height="1218" alt="image" src="https://github.com/user-attachments/assets/c8dde757-fe99-435b-a9a6-9f4cd35563cc" />
 
